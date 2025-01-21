@@ -104,6 +104,10 @@ sudo apt install -y nodejs npm
 ```bash
 node setupConfig.js
 ```
+is create .env file and try to add url to blacklist if in bloom-filter don't run in 127.0.0.1 run **node setupConfig.js**
+go to config/.env and change this:
+HOST_BLOOM_FILTER
+after this tun again **node setupConfig.js**
 
 ### if you want add details to DB (its run only if DB empty):
 ```bash
@@ -169,5 +173,5 @@ The installation comes with predefined environment variables in the config/.env.
 - **PORT_BLOOM_FILTER**: The port on which the bloom-filter server will run (Default: `'8081'`)
 - **HOST_BLOOM_FILTER**: The ip on which the bloom-filter server will run (Default: `'127.0.0.1'`)
 
-if you want to change go to config/.env in Node.js Server and change.
+if you want to change go to config/.env in Node.js Server and change. and run after node setupConfig.js.
 ---
