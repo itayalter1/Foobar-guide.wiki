@@ -1,5 +1,5 @@
 
-# Sign‐up and Login 🔑
+# Sign‐up, Login and Logout 🔑
 
 ## Navigating to the Login Page 🌐
 
@@ -46,3 +46,36 @@ If you've set up the **Node.js server** and configured data loading, you will al
 ![צילום מסך 2025-01-21 180747](https://github.com/user-attachments/assets/e68ed76c-15b9-4c0b-8348-c8d1fe83c5fc)
 ![צילום מסך 2025-01-21 180854](https://github.com/user-attachments/assets/4a036f4b-5efc-4bee-a794-e96ec674ee1a)
 ![צילום מסך 2025-01-21 180847](https://github.com/user-attachments/assets/ddb85335-bfea-495b-8714-3fc758e615e5)
+
+## Logging Out
+
+### Android Application:
+The Logout button is located in the bottom-right corner of the screen. 🔵
+Tapping on the button immediately logs you out and redirects you to the Login Page. 🔐
+
+### Web Application:
+
+The Logout button is located at the bottom of the left-hand navigation bar. 🔻
+Clicking on the button will safely log you out and take you back to the Login Page. 🔐
+
+## Editing a User Profile
+
+The application allows users to update their profile details, including their name and profile picture. Follow the steps below to make changes:
+How to Edit:
+in web edit button is located at the bottom of the left-hand navigation bar.
+in android edit user button is located in the bottom-left corner of the screen in the menu button.
+
+
+Modify the fields:
+Name: Update your display name. 🏛️
+Profile Picture: Upload a new image. Supported formats include JPEG and PNG. 🖼️
+Save your changes by clicking the Save button. 🔒
+![צילום מסך 2025-01-21 201105](https://github.com/user-attachments/assets/a982d774-d5f6-4f42-bf3a-7cb0ab4ed4b1)
+![צילום מסך 2025-01-21 201132](https://github.com/user-attachments/assets/68d4a544-4d09-4b0f-9acf-e7bdd1a2f1c5)
+
+## Deleting a User Account
+
+Deleting a user account is a permanent action and removes all associated data. This includes:
+All friendships. 🤝🖕
+All posts and comments made by the user. 🖬
+
