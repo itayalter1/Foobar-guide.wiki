@@ -8,7 +8,5 @@ This resource contains all the documentation you need to set up, run, and contri
 2. [Environment Setup](environment-setup)
 3. [Signup And Login](signup-and-login)
 4. [Handling Posts: Creation, Editing, and Removal Guide](handling-posts-creation-editing-and-removal-guide)
-5. [Handling friendship](Handling friendship)
-5. [Deployment and Access](deployment-and-access)
-
+5. [Handling friendship](handling-friendship)
 ---
