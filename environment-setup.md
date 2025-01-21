@@ -105,7 +105,7 @@ sudo apt install -y nodejs npm
 node setupConfig.js
 ```
 
-### if you want add details to DB:
+### if you want add details to DB (its run only if DB empty):
 ```bash
 node reload.js
 ```
