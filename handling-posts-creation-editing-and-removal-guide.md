@@ -1,8 +1,7 @@
 # Handling Posts: Creation, Editing, and Removal Guide
 ---
 
-## 1. Introduction
----
+## 1. Introduction!
 This section of the documentation delves into the functionalities associated with posts and comments within the application. It offers comprehensive guides on how users can create, edit, and delete posts and comments. Additionally, the system includes features to like and unlike posts. The frontend interface is powered by React and Android Studio, seamlessly interacting with backend services developed in Node.js.
 ---
 
