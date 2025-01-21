@@ -82,3 +82,5 @@ Deleting a user account is a permanent action and removes all associated data. T
 All friendships. 🤝🖕
 All posts and comments made by the user. 🖬
 
+![צילום מסך 2025-01-21 201537](https://github.com/user-attachments/assets/2dad21b5-8918-4ae5-8a97-974fba1f0a62)
+![צילום מסך 2025-01-21 201550](https://github.com/user-attachments/assets/d4c9dbac-ae27-4441-bc87-b8f2b1d69f35)
