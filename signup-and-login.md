@@ -57,6 +57,8 @@ Tapping on the button immediately logs you out and redirects you to the Login Pa
 
 The Logout button is located at the bottom of the left-hand navigation bar. 🔻
 Clicking on the button will safely log you out and take you back to the Login Page. 🔐
+![צילום מסך 2025-01-21 201350](https://github.com/user-attachments/assets/fbdb9039-fdb8-4f9e-acf7-c5df360ce751)
+![צילום מסך 2025-01-21 201415](https://github.com/user-attachments/assets/d427b9ab-3631-4fbe-a75c-c6b03ce3f25a)
 
 ## Editing a User Profile
 
@@ -70,6 +72,7 @@ Modify the fields:
 Name: Update your display name. 🏛️
 Profile Picture: Upload a new image. Supported formats include JPEG and PNG. 🖼️
 Save your changes by clicking the Save button. 🔒
+
 ![צילום מסך 2025-01-21 201105](https://github.com/user-attachments/assets/a982d774-d5f6-4f42-bf3a-7cb0ab4ed4b1)
 ![צילום מסך 2025-01-21 201132](https://github.com/user-attachments/assets/68d4a544-4d09-4b0f-9acf-e7bdd1a2f1c5)
 
