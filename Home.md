@@ -9,5 +9,5 @@ This resource contains all the documentation you need to set up, run, and contri
 3. [Signup, Login, Logout and Manage user](signup-and-login)
 4. [Handling Posts: Creation, Editing, and Removal Guide](handling-posts-creation-editing-and-removal-guide)
 5. [Handling friendship](handling-friendship)
-6. [dark and light mode](dark-light-mode)
+6. [dark and light mode](dark-mode-and-light-mode)
 ---
